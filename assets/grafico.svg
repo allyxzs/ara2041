@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="340" viewBox="0 0 760 340">
+<rect width="760" height="340" fill="#07090f"/>
+<text x="24" y="34" font-size="20" font-weight="bold" fill="#f3f6fb">ARA 2041 · Decontamination Robot Lab — demo scores</text>
+<text x="24" y="72" font-size="15" fill="#e5ebf5">North Bay</text><rect x="230" y="56" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="56" width="222" height="20" rx="6" fill="#f87171"/><text x="682" y="72" font-size="15" font-weight="bold" fill="#f87171">50.4</text>
+<text x="24" y="116" font-size="15" fill="#e5ebf5">Solvent Store</text><rect x="230" y="100" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="100" width="287" height="20" rx="6" fill="#f87171"/><text x="682" y="116" font-size="15" font-weight="bold" fill="#f87171">65.2</text>
+<text x="24" y="160" font-size="15" fill="#e5ebf5">Reactor Annex</text><rect x="230" y="144" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="144" width="182" height="20" rx="6" fill="#f87171"/><text x="682" y="160" font-size="15" font-weight="bold" fill="#f87171">41.3</text>
+<text x="24" y="204" font-size="15" fill="#e5ebf5">Loading Dock</text><rect x="230" y="188" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="188" width="348" height="20" rx="6" fill="#f87171"/><text x="682" y="204" font-size="15" font-weight="bold" fill="#f87171">79.2</text>
+<text x="24" y="248" font-size="15" fill="#e5ebf5">Waste Pit</text><rect x="230" y="232" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="232" width="213" height="20" rx="6" fill="#f87171"/><text x="682" y="248" font-size="15" font-weight="bold" fill="#f87171">48.3</text>
+<text x="24" y="292" font-size="15" fill="#e5ebf5">Clean Corridor</text><rect x="230" y="276" width="440" height="20" rx="6" fill="#1c2436"/><rect x="230" y="276" width="388" height="20" rx="6" fill="#f87171"/><text x="682" y="292" font-size="15" font-weight="bold" fill="#f87171">88.2</text>
+</svg>
