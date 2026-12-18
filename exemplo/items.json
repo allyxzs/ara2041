@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "name": "North Bay",
+      "contamination": 82,
+      "coverage": 64,
+      "battery": 71,
+      "shielding": 58
+    },
+    {
+      "name": "Solvent Store",
+      "contamination": 64,
+      "coverage": 78,
+      "battery": 83,
+      "shielding": 72
+    },
+    {
+      "name": "Reactor Annex",
+      "contamination": 91,
+      "coverage": 52,
+      "battery": 66,
+      "shielding": 49
+    }
+  ]
+}
